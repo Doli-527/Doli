@@ -1,0 +1,791 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Portfolio Presentation — UI/UX &amp; Web Designer</title>
+    <meta
+      name="description"
+      content="UI/UX Designer and Web Designer portfolio presentation with smooth scroll-based portrait animation."
+    />
+    <link rel="preload" as="image" href="./frames/frame_0001.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Allura&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body id="top">
+    <!-- Fixed scroll-driven 96-frame portrait animation background -->
+    <div class="bg-stage" aria-hidden="true">
+      <canvas id="sequence-canvas"></canvas>
+      <div class="bg-vignette"></div>
+    </div>
+
+    <!-- Subtle hairline scroll progress bar -->
+    <div class="scroll-progress" aria-hidden="true"></div>
+
+    <!-- Main Portfolio Content layered over the animated background -->
+    <main class="portfolio">
+      <!-- 1. HERO SECTION -->
+      <section class="hero" aria-label="Introduction">
+        <div class="hero-content">
+          <p class="hero-eyebrow">
+            <span>Designing Beautiful Digital Experiences</span>
+            <svg class="sparkle-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2c.6 5.2 4.8 9.4 10 10-5.2.6-9.4 4.8-10 10-.6-5.2-4.8-9.4-10-10 5.2-.6 9.4-4.8 10-10Z" />
+            </svg>
+          </p>
+
+          <h1 class="hero-title">
+            <span class="hero-title-main">PORTFOLIO</span>
+            <span class="hero-script-row">
+              <span class="hero-script">Presentation</span>
+              <svg class="hero-heart" viewBox="0 0 36 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M18 28.5C15 25.5 4.5 18.8 4.5 11.2 4.5 6.8 8 3.5 12.1 3.5c2.6 0 4.6 1.4 5.9 3.6 1.3-2.2 3.3-3.6 5.9-3.6 4.1 0 7.6 3.3 7.6 7.7 0 7.6-10.5 14.3-13.5 17.3Z" />
+              </svg>
+            </span>
+          </h1>
+
+          <p class="hero-role">UI/UX Designer &amp; Web Designer</p>
+
+          <p class="hero-summary">
+            I create human-centered digital experiences that are visually stunning, intuitive, and purpose-driven.
+          </p>
+
+          <div class="hero-cta-row">
+            <a class="hero-link" href="#case-studies">
+              <span>View Case Studies</span>
+              <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 10h12m0 0-4.5-4.5M16 10l-4.5 4.5" />
+              </svg>
+            </a>
+            <a class="hero-ghost-link" href="#contact">Let’s Talk</a>
+          </div>
+        </div>
+
+        <!-- Circular decorative rotating stamp floating on the hero -->
+        <div class="stamp hero-stamp" aria-hidden="true">
+          <svg class="stamp-ring" viewBox="0 0 140 140">
+            <defs>
+              <path
+                id="heroStampPath"
+                d="M 70,70 m -50,0 a 50,50 0 1,1 100,0 a 50,50 0 1,1 -100,0"
+              />
+            </defs>
+            <text>
+              <textPath href="#heroStampPath" startOffset="0%">
+                DESIGN WITH PURPOSE • BRING IDEAS TO LIFE •
+              </textPath>
+            </text>
+          </svg>
+          <svg class="stamp-center" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M16 26V13" />
+            <path d="M16 13c-3.5-1-6-4-5.5-7.5 3.5-.5 6.5 2 7.5 5.5" />
+            <path d="M16 16c3.5-1 6-4 5.5-7.5-3.5-.5-6.5 2-7.5 5.5" />
+            <path d="M16 21c-2.5-.5-4.5-2.2-5-4.8" />
+            <path d="M16 21c2.5-.5 4.5-2.2 5-4.8" />
+          </svg>
+        </div>
+
+        <a class="scroll-cue" href="#about" aria-label="Scroll down to Hello section">
+          <span class="scroll-cue-label">Scroll to explore</span>
+          <span class="scroll-cue-line" aria-hidden="true"></span>
+        </a>
+      </section>
+
+      <!-- 2. HELLO! + SERVICES -->
+      <section class="section intro-grid" id="about" aria-label="About and Services">
+        <!-- Dark Plum "Hello!" Card -->
+        <article class="card card-plum hello-card reveal">
+          <div class="hello-pattern" aria-hidden="true"></div>
+          <div class="hello-left">
+            <h2 class="script-heading">Hello!</h2>
+            <p class="hello-text">
+              I’m a UI/UX Designer and Web Designer passionate about crafting interfaces that connect brands with people. With a blend of strategy, creativity, and empathy — I turn ideas into meaningful digital solutions.
+            </p>
+          </div>
+
+          <div class="hello-divider" aria-hidden="true"></div>
+
+          <ul class="hello-facts" aria-label="Designer highlights">
+            <li class="fact-item">
+              <span class="fact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="8.5" r="3.5" />
+                  <path d="M5.5 19.5c1.3-3.4 3.8-5 6.5-5s5.2 1.6 6.5 5" />
+                </svg>
+              </span>
+              <span class="fact-copy">
+                <strong>5+ Years</strong>
+                <span>Experience</span>
+              </span>
+            </li>
+            <li class="fact-item">
+              <span class="fact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 21s-6-5.2-6-10a6 6 0 1 1 12 0c0 4.8-6 10-6 10Z" />
+                  <circle cx="12" cy="11" r="2.2" />
+                </svg>
+              </span>
+              <span class="fact-copy">
+                <strong>Based in</strong>
+                <span>Worldwide</span>
+              </span>
+            </li>
+            <li class="fact-item">
+              <span class="fact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 19.6c-1.8-1.6-7-5.4-7-10.2a4 4 0 0 1 7-2.6 4 4 0 0 1 7 2.6c0 4.8-5.2 8.6-7 10.2Z" />
+                </svg>
+              </span>
+              <span class="fact-copy">
+                <strong>Design is</strong>
+                <span>my passion</span>
+              </span>
+            </li>
+          </ul>
+        </article>
+
+        <!-- Blush-Ivory "Services" Card -->
+        <article class="card card-ivory services-card reveal" aria-labelledby="services-heading">
+          <div class="section-header compact">
+            <span class="eyebrow-pill">What I Do</span>
+            <h2 class="serif-heading" id="services-heading">Services</h2>
+          </div>
+
+          <ul class="services-list">
+            <li class="service-item">
+              <span class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="m14.5 5.5 4 4" />
+                  <path d="M6 18l3.5-.8L18.7 8a1.8 1.8 0 0 0-2.6-2.6L6.8 14.5 6 18Z" />
+                  <path d="M4 20h16" />
+                </svg>
+              </span>
+              <div>
+                <h3>UI/UX Design</h3>
+                <p>User research, wireframing, prototyping &amp; testing</p>
+              </div>
+            </li>
+            <li class="service-item">
+              <span class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="4.5" width="13" height="10" rx="2" />
+                  <path d="M6.5 18h6" />
+                  <rect x="17" y="8.5" width="4.5" height="9.5" rx="1.2" />
+                </svg>
+              </span>
+              <div>
+                <h3>Web Design</h3>
+                <p>Modern, responsive websites that convert</p>
+              </div>
+            </li>
+            <li class="service-item">
+              <span class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 3.8l2.5 5 5.5.8-4 3.9.9 5.5-4.9-2.6-4.9 2.6.9-5.5-4-3.9 5.5-.8 2.5-5Z" />
+                </svg>
+              </span>
+              <div>
+                <h3>Branding</h3>
+                <p>Visual identity, logo design &amp; brand guidelines</p>
+              </div>
+            </li>
+            <li class="service-item">
+              <span class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="5" y="5" width="14" height="14" rx="2.5" />
+                  <path d="M9 1v3m6-3v3M9 20v3m6-3v3M1 9h3m-3 6h3m16-6h3m-3 6h3" />
+                  <circle cx="12" cy="12" r="2.2" />
+                </svg>
+              </span>
+              <div>
+                <h3>Digital Design</h3>
+                <p>Social media design, banners, presentations &amp; more</p>
+              </div>
+            </li>
+          </ul>
+        </article>
+      </section>
+
+      <!-- 3. SELECTED WORK — PROJECT CASE STUDIES -->
+      <section class="section card card-ivory work-panel reveal" id="case-studies" aria-labelledby="work-heading">
+        <div class="section-header">
+          <span class="eyebrow-pill">Selected Work</span>
+          <h2 class="serif-heading heading-with-sparkle" id="work-heading">
+            Project Case Studies
+            <svg class="sparkle-icon small" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2c.6 5.2 4.8 9.4 10 10-5.2.6-9.4 4.8-10 10-.6-5.2-4.8-9.4-10-10 5.2-.6 9.4-4.8 10-10Z" />
+            </svg>
+          </h2>
+        </div>
+
+        <div class="case-grid">
+          <!-- Case Study 01: Wellness Studio -->
+          <article class="case-card reveal">
+            <button
+              class="case-card-trigger"
+              type="button"
+              data-case-id="wellness"
+              aria-label="Open Wellness Studio case study details"
+            >
+              <div class="case-media mockup-wellness">
+                <span class="case-num">01</span>
+                <div class="mock-laptop" aria-hidden="true">
+                  <div class="mock-laptop-screen">
+                    <div class="wl-nav">
+                      <span class="wl-brand">WELLNESS</span>
+                      <span class="wl-dots"><i></i><i></i><i></i></span>
+                    </div>
+                    <div class="wl-hero">
+                      <div class="wl-copy">
+                        <span class="wl-pill">HOLISTIC</span>
+                        <strong>Breathe &amp; Balance</strong>
+                        <span class="wl-cta">Book Session</span>
+                      </div>
+                      <div class="wl-arch">
+                        <svg viewBox="0 0 60 72" fill="none">
+                          <circle cx="30" cy="18" r="7" fill="#5e3343" />
+                          <path d="M14 58c4-11 9-19 16-24 7 5 12 13 16 24" fill="#5e3343" />
+                          <path d="M10 35c7 2 14-3 20-9 6 6 13 11 20 9" stroke="#5e3343" stroke-width="3.2" stroke-linecap="round" />
+                          <path d="M12 58h36" stroke="#c88d7b" stroke-width="2" stroke-linecap="round" />
+                        </svg>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="mock-laptop-base"></div>
+                </div>
+                <div class="mock-phone mini-wellness" aria-hidden="true">
+                  <div class="mp-notch"></div>
+                  <div class="mp-body">
+                    <span class="wl-mini-title">Calm Studio</span>
+                    <div class="mp-arch"></div>
+                    <span class="mp-line wide"></span>
+                    <span class="mp-line short"></span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="case-body">
+                <h3>Wellness Studio</h3>
+                <p class="case-cat">Website Design</p>
+                <p class="case-desc">A calming, elegant website for a holistic wellness brand.</p>
+                <div class="case-footer">
+                  <span class="case-role">Role: UI/UX Design, Web Design</span>
+                  <span class="case-arrow" aria-hidden="true">↗</span>
+                </div>
+              </div>
+            </button>
+          </article>
+
+          <!-- Case Study 02: FinTrack App -->
+          <article class="case-card reveal">
+            <button
+              class="case-card-trigger"
+              type="button"
+              data-case-id="fintrack"
+              aria-label="Open FinTrack App case study details"
+            >
+              <div class="case-media mockup-fintrack">
+                <span class="case-num">02</span>
+                <div class="ft-float ft-left" aria-hidden="true">
+                  <span class="ft-label">Savings</span>
+                  <strong>+24%</strong>
+                  <div class="ft-bars">
+                    <i style="height: 38%"></i>
+                    <i style="height: 62%"></i>
+                    <i style="height: 48%"></i>
+                    <i style="height: 85%"></i>
+                  </div>
+                </div>
+
+                <div class="mock-phone ft-phone" aria-hidden="true">
+                  <div class="mp-notch"></div>
+                  <div class="ft-screen">
+                    <span class="ft-top-label">FinTrack Balance</span>
+                    <strong class="ft-amount">$12,480</strong>
+                    <div class="ft-ring-row">
+                      <div class="ft-donut"></div>
+                      <div class="ft-legend">
+                        <span><i></i>Needs</span>
+                        <span><i class="alt"></i>Goals</span>
+                      </div>
+                    </div>
+                    <div class="ft-mini-card">
+                      <span>Monthly Goal</span>
+                      <div class="ft-meter"><i style="width: 74%"></i></div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="ft-float ft-right" aria-hidden="true">
+                  <span class="ft-label">Spent</span>
+                  <strong>$1,840</strong>
+                  <span class="ft-pill">On track</span>
+                </div>
+              </div>
+
+              <div class="case-body">
+                <h3>FinTrack App</h3>
+                <p class="case-cat">Mobile App Design</p>
+                <p class="case-desc">Personal finance app that simplifies money management.</p>
+                <div class="case-footer">
+                  <span class="case-role">Role: UI/UX Design, Prototyping</span>
+                  <span class="case-arrow" aria-hidden="true">↗</span>
+                </div>
+              </div>
+            </button>
+          </article>
+
+          <!-- Case Study 03: Bloom & Co. -->
+          <article class="case-card case-card-wide reveal">
+            <button
+              class="case-card-trigger"
+              type="button"
+              data-case-id="bloom"
+              aria-label="Open Bloom & Co. case study details"
+            >
+              <div class="case-media mockup-bloom">
+                <span class="case-num">03</span>
+                <div class="bl-frame" aria-hidden="true">
+                  <div class="bl-frame-inner">
+                    <span class="bl-wordmark">Bloom &amp; Co.</span>
+                    <span class="bl-sub">FLORAL &amp; LIFESTYLE</span>
+                  </div>
+                </div>
+
+                <div class="bl-card" aria-hidden="true">
+                  <svg class="bl-botanical" viewBox="0 0 36 48" fill="none" stroke="#d99482" stroke-width="1.3">
+                    <path d="M18 44V14" />
+                    <path d="M18 28c-6 0-10-4-10-10 6 0 10 4 10 10Z" />
+                    <path d="M18 22c6 0 10-4 10-10-6 0-10 4-10 10Z" />
+                  </svg>
+                  <span class="bl-card-name">Bloom &amp; Co.</span>
+                </div>
+
+                <div class="bl-notebook" aria-hidden="true">
+                  <span class="bl-ribbon"></span>
+                  <span class="bl-nb-line"></span>
+                  <span class="bl-nb-line short"></span>
+                  <span class="bl-nb-line"></span>
+                </div>
+              </div>
+
+              <div class="case-body">
+                <h3>Bloom &amp; Co.</h3>
+                <p class="case-cat">Brand Identity</p>
+                <p class="case-desc">Brand identity for a boutique floral &amp; lifestyle brand.</p>
+                <div class="case-footer">
+                  <span class="case-role">Role: Branding, Visual Identity</span>
+                  <span class="case-arrow" aria-hidden="true">↗</span>
+                </div>
+              </div>
+            </button>
+          </article>
+        </div>
+      </section>
+
+      <!-- 4. RESULTS + KIND WORDS -->
+      <section class="section card card-ivory impact-panel reveal" aria-label="Results and Testimonial">
+        <div class="results-col">
+          <span class="eyebrow-pill">Impact That Matters</span>
+          <h2 class="serif-heading">Results</h2>
+
+          <ul class="stats-grid" aria-label="Impact statistics">
+            <li class="stat-item">
+              <span class="stat-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="8" />
+                  <path d="M9 12.5 11 14.5l4.2-4.5" />
+                </svg>
+              </span>
+              <strong class="stat-value" data-target="50" data-suffix="+">50+</strong>
+              <span class="stat-label">Projects Completed</span>
+            </li>
+
+            <li class="stat-item">
+              <span class="stat-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="8" />
+                  <path d="M8.8 14s1.3 2 3.2 2 3.2-2 3.2-2" />
+                  <circle cx="9.5" cy="10" r=".7" fill="currentColor" />
+                  <circle cx="14.5" cy="10" r=".7" fill="currentColor" />
+                </svg>
+              </span>
+              <strong class="stat-value" data-target="98" data-suffix="%">98%</strong>
+              <span class="stat-label">Client Satisfaction</span>
+            </li>
+
+            <li class="stat-item">
+              <span class="stat-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="m14.5 9.5-5 5" />
+                  <path d="M12.5 4.5c3.5-.5 6.5 1 7 4.5-.2 2.5-1.6 5.2-4 7.5L12 19l-2.5-2.5c-2.4-2.3-3.8-5-4-7.5.5-3.5 3.5-5 7-4.5Z" />
+                </svg>
+              </span>
+              <strong class="stat-value" data-target="3" data-suffix="x">3x</strong>
+              <span class="stat-label">Avg. Increase in User Engagement</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="impact-divider" aria-hidden="true"></div>
+
+        <div class="testimonial-col">
+          <div class="testimonial-copy">
+            <span class="eyebrow-pill">Kind Words</span>
+            <blockquote class="testimonial-quote">
+              “Working with her was an absolute pleasure. She understood our vision perfectly and delivered beyond expectations.”
+            </blockquote>
+            <p class="testimonial-author">
+              <strong>— Sarah L.</strong>
+              <span>Founder, Bloom &amp; Co.</span>
+            </p>
+          </div>
+
+          <div class="testimonial-avatar-wrap">
+            <div class="avatar-dots" aria-hidden="true"></div>
+            <div class="testimonial-avatar" role="img" aria-label="Portrait monogram for Sarah L., Founder of Bloom & Co.">
+              <span>SL</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. CONTACT SECTION -->
+      <section class="section contact-grid" id="contact" aria-label="Contact and Newsletter">
+        <div class="card card-ivory contact-card reveal">
+          <div class="contact-main">
+            <h2 class="serif-heading contact-heading">
+              Let’s Create<br />
+              <span>Something Amazing</span>
+              <svg class="inline-heart" viewBox="0 0 24 22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 19.5c-2-1.8-8.5-6-8.5-11.2A4.8 4.8 0 0 1 12 5a4.8 4.8 0 0 1 8.5 3.3c0 5.2-6.5 9.4-8.5 11.2Z" />
+              </svg>
+            </h2>
+            <p class="contact-desc">
+              Have a project in mind or just want to say hi? I’d love to hear from you!
+            </p>
+
+            <ul class="contact-list">
+              <li>
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="3" y="5" width="18" height="14" rx="2.5" />
+                    <path d="m4 7 8 6 8-6" />
+                  </svg>
+                </span>
+                <button class="copy-email-btn" type="button" data-email="hello@yourstudio.com">
+                  hello@yourstudio.com
+                </button>
+                <span class="copy-status" id="copy-status" role="status" aria-live="polite"></span>
+              </li>
+              <li>
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="9" />
+                    <path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18" />
+                  </svg>
+                </span>
+                <a href="https://example.com" target="_blank" rel="noreferrer">www.yourstudio.com</a>
+              </li>
+              <li>
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 21s-6-5.2-6-10a6 6 0 1 1 12 0c0 4.8-6 10-6 10Z" />
+                    <circle cx="12" cy="11" r="2.2" />
+                  </svg>
+                </span>
+                <span>Available Worldwide</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="stamp footer-stamp" aria-hidden="true">
+            <svg class="stamp-ring" viewBox="0 0 140 140">
+              <defs>
+                <path
+                  id="footerStampPath"
+                  d="M 70,70 m -48,0 a 48,48 0 1,1 96,0 a 48,48 0 1,1 -96,0"
+                />
+              </defs>
+              <text>
+                <textPath href="#footerStampPath" startOffset="0%">
+                  LET’S BRING • YOUR VISION • TO LIFE •
+                </textPath>
+              </text>
+            </svg>
+            <span class="footer-stamp-center">YOUR<br /><strong>VISION</strong></span>
+          </div>
+        </div>
+
+        <div class="contact-right">
+          <!-- Dark Plum "Let's Connect" Card -->
+          <div class="card card-plum connect-card reveal">
+            <h3>Let’s Connect</h3>
+            <ul class="social-grid">
+              <li>
+                <a href="https://instagram.com" target="_blank" rel="noreferrer">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                    <rect x="3.5" y="3.5" width="17" height="17" rx="5" />
+                    <circle cx="12" cy="12" r="4" />
+                    <circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none" />
+                  </svg>
+                  <span><strong>Instagram</strong><small>@yourstudio</small></span>
+                </a>
+              </li>
+              <li>
+                <a href="https://behance.net" target="_blank" rel="noreferrer">
+                  <span class="social-glyph" aria-hidden="true">Bē</span>
+                  <span><strong>Behance</strong><small>yourstudio</small></span>
+                </a>
+              </li>
+              <li>
+                <a href="https://linkedin.com" target="_blank" rel="noreferrer">
+                  <span class="social-glyph" aria-hidden="true">in</span>
+                  <span><strong>LinkedIn</strong><small>yourstudio</small></span>
+                </a>
+              </li>
+              <li>
+                <a href="https://dribbble.com" target="_blank" rel="noreferrer">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                    <circle cx="12" cy="12" r="8.5" />
+                    <path d="M5.5 8.5c4.5 1 8.5 3.8 11.5 10.5M4.2 14.5c4.2-1.8 9.2-2.2 15.8-.8M16.5 4.8c-1.8 4.2-5 7.2-10 9" />
+                  </svg>
+                  <span><strong>Dribbble</strong><small>yourstudio</small></span>
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Blush-Ivory "Stay Inspired" Newsletter Card -->
+          <div class="card card-ivory newsletter-card reveal">
+            <div class="newsletter-head">
+              <div>
+                <h3>Stay Inspired</h3>
+                <p>Get design tips, inspiration, and resources straight to your inbox.</p>
+              </div>
+              <svg class="newsletter-sprig" viewBox="0 0 48 64" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M24 60V10" />
+                <path d="M24 46c-8-1-12-7-12-13 6 0 11 5 12 13Z" />
+                <path d="M24 34c8-1 12-7 12-13-6 0-11 5-12 13Z" />
+                <path d="M24 22c-6-1-9-5-9-10 5 0 8 4 9 10Z" />
+              </svg>
+            </div>
+
+            <form class="newsletter-form" id="newsletter-form" novalidate>
+              <label class="sr-only" for="newsletter-email">Email address</label>
+              <input
+                id="newsletter-email"
+                name="email"
+                type="email"
+                autocomplete="email"
+                placeholder="Your email address"
+                required
+              />
+              <button type="submit">Subscribe</button>
+            </form>
+            <p class="form-feedback" id="newsletter-feedback" role="status" aria-live="polite"></p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. CLIENT TESTIMONIALS -->
+      <section class="section card card-ivory testimonials-panel reveal" id="testimonials" aria-labelledby="testimonials-heading">
+        <div class="section-header testimonials-header">
+          <div>
+            <span class="eyebrow-pill">Client Testimonials</span>
+            <h2 class="serif-heading heading-with-sparkle" id="testimonials-heading">
+              Loved by Brands &amp; Founders
+              <svg class="sparkle-icon small" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2c.6 5.2 4.8 9.4 10 10-5.2.6-9.4 4.8-10 10-.6-5.2-4.8-9.4-10-10 5.2-.6 9.4-4.8 10-10Z" />
+              </svg>
+            </h2>
+          </div>
+          <p class="testimonials-sub">
+            Kind feedback from teams and founders I’ve partnered with to turn ideas into memorable digital products.
+          </p>
+        </div>
+
+        <div class="testimonials-grid">
+          <article class="t-card reveal">
+            <div class="t-card-top">
+              <div class="t-stars" role="img" aria-label="5 out of 5 stars">★★★★★</div>
+              <span class="t-mark" aria-hidden="true">“</span>
+            </div>
+            <blockquote class="t-quote">
+              “Every interaction felt calm, intentional, and effortless. Online class bookings rose significantly within weeks of launching our redesigned website.”
+            </blockquote>
+            <div class="t-author">
+              <span class="t-avatar mk" aria-hidden="true">MK</span>
+              <div>
+                <strong>Maya K.</strong>
+                <span>Co-Founder, Wellness Studio</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="t-card t-card-featured reveal">
+            <div class="t-card-top">
+              <div class="t-stars" role="img" aria-label="5 out of 5 stars">★★★★★</div>
+              <span class="t-mark" aria-hidden="true">“</span>
+            </div>
+            <blockquote class="t-quote">
+              “She translated complex financial flows into an intuitive mobile experience our users genuinely love returning to every single day.”
+            </blockquote>
+            <div class="t-author">
+              <span class="t-avatar dr" aria-hidden="true">DR</span>
+              <div>
+                <strong>Daniel R.</strong>
+                <span>Product Lead, FinTrack App</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="t-card reveal">
+            <div class="t-card-top">
+              <div class="t-stars" role="img" aria-label="5 out of 5 stars">★★★★★</div>
+              <span class="t-mark" aria-hidden="true">“</span>
+            </div>
+            <blockquote class="t-quote">
+              “A rare balance of strategic thinking and exquisite visual craft. She elevated our brand identity seamlessly from concept to final handoff.”
+            </blockquote>
+            <div class="t-author">
+              <span class="t-avatar em" aria-hidden="true">EM</span>
+              <div>
+                <strong>Elena M.</strong>
+                <span>Creative Director, Atelier North</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 7. SITE FOOTER -->
+      <footer class="section card card-plum site-footer reveal" aria-label="Site Footer">
+        <div class="footer-top">
+          <div class="footer-brand">
+            <a class="footer-wordmark" href="#top">
+              <span class="fw-serif">PORTFOLIO</span>
+              <span class="fw-script">Presentation</span>
+            </a>
+            <p class="footer-tagline">
+              Crafting human-centered digital experiences with strategy, empathy, and timeless visual clarity.
+            </p>
+            <span class="footer-availability">
+              <i aria-hidden="true"></i>
+              Available for freelance projects
+            </span>
+          </div>
+
+          <nav class="footer-col" aria-label="Explore">
+            <h3>Explore</h3>
+            <ul>
+              <li><a href="#top">Home</a></li>
+              <li><a href="#about">About</a></li>
+              <li><a href="#services-heading">Services</a></li>
+              <li><a href="#case-studies">Case Studies</a></li>
+              <li><a href="#testimonials">Testimonials</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </nav>
+
+          <div class="footer-col">
+            <h3>Services</h3>
+            <ul>
+              <li><a href="#services-heading">UI/UX Design</a></li>
+              <li><a href="#services-heading">Web Design</a></li>
+              <li><a href="#services-heading">Branding</a></li>
+              <li><a href="#services-heading">Digital Design</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col footer-connect">
+            <h3>Get in Touch</h3>
+            <ul class="footer-contact-links">
+              <li><a href="mailto:hello@yourstudio.com">hello@yourstudio.com</a></li>
+              <li><span>Based Worldwide</span></li>
+            </ul>
+            <div class="footer-socials" aria-label="Social media">
+              <a href="https://instagram.com" target="_blank" rel="noreferrer" aria-label="Instagram">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                  <rect x="3.5" y="3.5" width="17" height="17" rx="5" />
+                  <circle cx="12" cy="12" r="4" />
+                  <circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none" />
+                </svg>
+              </a>
+              <a href="https://behance.net" target="_blank" rel="noreferrer" aria-label="Behance">
+                <span>Bē</span>
+              </a>
+              <a href="https://linkedin.com" target="_blank" rel="noreferrer" aria-label="LinkedIn">
+                <span>in</span>
+              </a>
+              <a href="https://dribbble.com" target="_blank" rel="noreferrer" aria-label="Dribbble">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                  <circle cx="12" cy="12" r="8.5" />
+                  <path d="M5.5 8.5c4.5 1 8.5 3.8 11.5 10.5M4.2 14.5c4.2-1.8 9.2-2.2 15.8-.8M16.5 4.8c-1.8 4.2-5 7.2-10 9" />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p class="footer-copy">© <span id="year">2026</span> Your Studio. All rights reserved.</p>
+          <p class="footer-note">Designed with warmth, intention &amp; smooth scroll motion</p>
+          <a class="back-to-top" href="#top" aria-label="Back to top">
+            <span>Back to top</span>
+            <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M10 15V5m0 0-4.5 4.5M10 5l4.5 4.5" />
+            </svg>
+          </a>
+        </div>
+      </footer>
+    </main>
+
+    <!-- Case Study Preview Modal (native top-layer dialog with light-dismiss) -->
+    <dialog
+      id="case-dialog"
+      class="case-dialog"
+      closedby="any"
+      aria-labelledby="case-dialog-title"
+    >
+      <div class="case-dialog-inner">
+        <div class="case-dialog-top">
+          <span class="eyebrow-pill" id="case-dialog-cat">Case Study</span>
+          <button class="dialog-close" type="button" id="case-dialog-close" aria-label="Close case study details">
+            ×
+          </button>
+        </div>
+
+        <h2 class="serif-heading" id="case-dialog-title">Project Title</h2>
+        <p class="dialog-summary" id="case-dialog-summary"></p>
+
+        <dl class="dialog-meta">
+          <div>
+            <dt>Role</dt>
+            <dd id="case-dialog-role"></dd>
+          </div>
+          <div>
+            <dt>Timeline</dt>
+            <dd id="case-dialog-timeline"></dd>
+          </div>
+          <div>
+            <dt>Outcome</dt>
+            <dd id="case-dialog-outcome"></dd>
+          </div>
+        </dl>
+
+        <div class="dialog-deliverables">
+          <h3>Key Deliverables</h3>
+          <ul id="case-dialog-deliverables"></ul>
+        </div>
+      </div>
+    </dialog>
+
+    <script src="./script.js" defer></script>
+  </body>
+</html>
