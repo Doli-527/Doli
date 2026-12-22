@@ -71,7 +71,6 @@
     } else {
       drawH = viewHeight;
       drawW = viewHeight * imgRatio;
-      // Bias slightly right on desktop so the portrait frames beautifully beside hero text
       const focusX = viewWidth >= 900 ? 0.48 : 0.5;
       offsetX = (viewWidth - drawW) * focusX;
       offsetY = 0;
@@ -306,102 +305,85 @@
   }
 
   /* =========================================================
-     3. Animated Impact Counters (scroll-triggered)
+     3. Project Details Modal (light-dismiss + smooth exit)
      ========================================================= */
-  const statValues = document.querySelectorAll(".stat-value[data-target]");
-  if (statValues.length > 0 && !prefersReducedMotion) {
-    const animateCounter = (el) => {
-      const target = Number(el.dataset.target || 0);
-      const suffix = el.dataset.suffix || "";
-      const duration = 1100;
-      const start = performance.now();
-
-      const step = (now) => {
-        const t = Math.min(1, (now - start) / duration);
-        const eased = 1 - Math.pow(1 - t, 3);
-        const val = Math.round(eased * target);
-        el.textContent = `${val}${suffix}`;
-        if (t < 1) {
-          window.requestAnimationFrame(step);
-        }
-      };
-      window.requestAnimationFrame(step);
-    };
-
-    const statsObserver = new IntersectionObserver(
-      (entries) => {
-        for (const entry of entries) {
-          if (entry.isIntersecting) {
-            animateCounter(entry.target);
-            statsObserver.unobserve(entry.target);
-          }
-        }
-      },
-      { threshold: 0.6 }
-    );
-    statValues.forEach((el) => statsObserver.observe(el));
-  }
-
-  /* =========================================================
-     4. Case Study Modal Dialog (light-dismiss + smooth exit)
-     ========================================================= */
-  const CASE_DATA = {
-    wellness: {
-      cat: "Website Design",
-      title: "Wellness Studio",
+  const PROJECT_DATA = {
+    yatralok: {
+      cat: "Major Full-Stack Project",
+      title: "YatraLok",
+      subtitle: "Smart Tourist Safety Monitoring & Incident Response System",
       summary:
-        "Redesigned the digital home for a holistic wellness studio, focusing on serene visual pacing, effortless class booking, and warm editorial storytelling across desktop and mobile.",
-      role: "UI/UX Design, Web Design",
-      timeline: "6 Weeks",
-      outcome: "+42% online class bookings",
-      deliverables: [
-        "User research & journey mapping",
-        "Responsive desktop & mobile website UI",
-        "Booking flow prototype & usability testing",
-        "Soft blush & serif component design system",
+        "A smart tourist safety platform designed to improve tourist security through digital tourist identification, GPS-based location tracking, emergency SOS alerts, police response management and AI/ML-based risk assessment.",
+      listHeading: "Key Features",
+      highlights: [
+        "Digital Tourist ID",
+        "Emergency SOS Alert System",
+        "GPS Location Tracking",
+        "Police and Admin Dashboard",
+        "AI/ML-Based Risk Assessment",
+        "Incident Lifecycle Monitoring",
+        "Emergency Response Management",
       ],
+      tech: ["React", "React Native", "Python", "AI/ML", "Backend"],
+      repo: "",
     },
-    fintrack: {
-      cat: "Mobile App Design",
-      title: "FinTrack App",
+    iris: {
+      cat: "Machine Learning · Classification",
+      title: "Iris Flower Classification",
+      subtitle: "CodeAlpha Data Science Internship Project",
       summary:
-        "A calm personal finance app that turns daily budgeting into an encouraging habit through clear balance snapshots, goal progress meters, and low-friction expense logging.",
-      role: "UI/UX Design, Prototyping",
-      timeline: "8 Weeks",
-      outcome: "3x weekly active engagement",
-      deliverables: [
-        "Information architecture & wireframes",
-        "iOS & Android interactive Figma prototype",
-        "Data visualization widget library",
-        "Design QA & micro-interaction specs",
+        "A machine learning classification project that predicts Iris flower species using the Decision Tree algorithm based on sepal and petal measurements.",
+      listHeading: "Implementation Details",
+      highlights: [
+        "Implemented Decision Tree Classification using Scikit-learn",
+        "Dataset split: 120 training samples and 30 testing samples",
+        "Recorded accuracy: 1.0 (100%) on this particular test split",
       ],
+      tech: ["Python", "Scikit-learn", "Pandas", "NumPy"],
+      repo: "https://github.com/Doli-527/CodeAlpha_Iris_Classification",
     },
-    bloom: {
-      cat: "Brand Identity",
-      title: "Bloom & Co.",
+    unemployment: {
+      cat: "Data Analysis · Visualization",
+      title: "Unemployment Analysis",
+      subtitle: "CodeAlpha Data Science Internship Project",
       summary:
-        "Crafted a romantic, timeless visual identity for a boutique floral and lifestyle studio—blending refined editorial typography, delicate botanical marks, and tactile print stationery.",
-      role: "Branding, Visual Identity",
-      timeline: "4 Weeks",
-      outcome: "Unified print & digital launch",
-      deliverables: [
-        "Primary wordmark, monogram & botanical icons",
-        "Color palette & typography guidelines",
-        "Business cards, packaging & notebook mockups",
-        "Social launch template kit",
+        "A data analysis project focused on exploring unemployment trends and visualizing patterns using Python.",
+      listHeading: "What It Covers",
+      highlights: [
+        "Data loading, inspection, and preprocessing with Pandas and NumPy",
+        "Exploratory analysis of unemployment trends and patterns",
+        "Visualizations built with Matplotlib",
       ],
+      tech: ["Python", "Pandas", "NumPy", "Matplotlib"],
+      repo: "https://github.com/Doli-527/CodeAlpha_Unemployment_Analysis",
+    },
+    carprice: {
+      cat: "Machine Learning · Regression",
+      title: "Car Price Prediction",
+      subtitle: "CodeAlpha Data Science Internship Project",
+      summary:
+        "A machine learning project that predicts car prices using relevant vehicle features and regression techniques.",
+      listHeading: "What It Covers",
+      highlights: [
+        "Feature preparation and data handling with Pandas and NumPy",
+        "Regression modeling implemented with Scikit-learn",
+        "Predicting car prices from relevant vehicle attributes",
+      ],
+      tech: ["Python", "Pandas", "NumPy", "Scikit-learn"],
+      repo: "https://github.com/Doli-527/CodeAlpha_Car_Price_Prediction",
     },
   };
 
-  const dialog = document.getElementById("case-dialog");
-  const dialogCloseBtn = document.getElementById("case-dialog-close");
-  const dialogCat = document.getElementById("case-dialog-cat");
-  const dialogTitle = document.getElementById("case-dialog-title");
-  const dialogSummary = document.getElementById("case-dialog-summary");
-  const dialogRole = document.getElementById("case-dialog-role");
-  const dialogTimeline = document.getElementById("case-dialog-timeline");
-  const dialogOutcome = document.getElementById("case-dialog-outcome");
-  const dialogDeliverables = document.getElementById("case-dialog-deliverables");
+  const dialog = document.getElementById("project-dialog");
+  const dialogCloseBtn = document.getElementById("project-dialog-close");
+  const dialogCat = document.getElementById("project-dialog-cat");
+  const dialogTitle = document.getElementById("project-dialog-title");
+  const dialogSubtitle = document.getElementById("project-dialog-subtitle");
+  const dialogSummary = document.getElementById("project-dialog-summary");
+  const dialogListHeading = document.getElementById("project-dialog-list-heading");
+  const dialogHighlights = document.getElementById("project-dialog-highlights");
+  const dialogTech = document.getElementById("project-dialog-tech");
+  const dialogRepo = document.getElementById("project-dialog-repo");
 
   let supportsDisplayTransition;
   function canTransitionDisplay() {
@@ -441,22 +423,38 @@
   }
 
   if (dialog) {
-    document.querySelectorAll("[data-case-id]").forEach((btn) => {
+    document.querySelectorAll("[data-project-id]").forEach((btn) => {
       btn.addEventListener("click", () => {
-        const data = CASE_DATA[btn.dataset.caseId];
+        const data = PROJECT_DATA[btn.dataset.projectId];
         if (!data) return;
+
         dialogCat.textContent = data.cat;
         dialogTitle.textContent = data.title;
+        dialogSubtitle.textContent = data.subtitle;
         dialogSummary.textContent = data.summary;
-        dialogRole.textContent = data.role;
-        dialogTimeline.textContent = data.timeline;
-        dialogOutcome.textContent = data.outcome;
-        dialogDeliverables.innerHTML = "";
-        data.deliverables.forEach((item) => {
+        dialogListHeading.textContent = data.listHeading;
+
+        dialogHighlights.innerHTML = "";
+        data.highlights.forEach((item) => {
           const li = document.createElement("li");
           li.textContent = item;
-          dialogDeliverables.appendChild(li);
+          dialogHighlights.appendChild(li);
         });
+
+        dialogTech.innerHTML = "";
+        data.tech.forEach((item) => {
+          const li = document.createElement("li");
+          li.textContent = item;
+          dialogTech.appendChild(li);
+        });
+
+        if (data.repo) {
+          dialogRepo.href = data.repo;
+          dialogRepo.hidden = false;
+        } else {
+          dialogRepo.hidden = true;
+        }
+
         dialog.removeAttribute("data-closing");
         dialog.showModal();
       });
@@ -469,7 +467,7 @@
       closeDialogSmoothly(dialog);
     });
 
-    // Fallback for browsers without native closedby="any" (e.g., Safari)
+    // Fallback for browsers without native closedby="any"
     if (!("closedBy" in HTMLDialogElement.prototype)) {
       dialog.addEventListener("click", (event) => {
         if (event.target !== dialog) return;
@@ -487,14 +485,14 @@
   }
 
   /* =========================================================
-     5. Copy Email & Newsletter Form Feedback
+     4. Copy Email Feedback & Dynamic Copyright Year
      ========================================================= */
   const copyBtn = document.querySelector(".copy-email-btn");
   const copyStatus = document.getElementById("copy-status");
   if (copyBtn && copyStatus) {
     let statusTimer = null;
     copyBtn.addEventListener("click", async () => {
-      const email = copyBtn.dataset.email || "hello@yourstudio.com";
+      const email = copyBtn.dataset.email || "choudharydoli4@gmail.com";
       try {
         if (navigator.clipboard && window.isSecureContext) {
           await navigator.clipboard.writeText(email);
@@ -508,31 +506,14 @@
           document.execCommand("copy");
           temp.remove();
         }
-        copyStatus.textContent = "Copied!";
+        copyStatus.textContent = "Email copied!";
       } catch {
-        copyStatus.textContent = "hello@yourstudio.com";
+        copyStatus.textContent = email;
       }
       window.clearTimeout(statusTimer);
       statusTimer = window.setTimeout(() => {
         copyStatus.textContent = "";
-      }, 2200);
-    });
-  }
-
-  const newsletterForm = document.getElementById("newsletter-form");
-  const newsletterInput = document.getElementById("newsletter-email");
-  const newsletterFeedback = document.getElementById("newsletter-feedback");
-  if (newsletterForm && newsletterInput && newsletterFeedback) {
-    newsletterForm.addEventListener("submit", (event) => {
-      event.preventDefault();
-      const email = newsletterInput.value.trim();
-      if (!email || !newsletterInput.checkValidity()) {
-        newsletterFeedback.textContent = "Please enter a valid email address.";
-        newsletterInput.focus();
-        return;
-      }
-      newsletterFeedback.textContent = `Thanks for subscribing — welcome, ${email}!`;
-      newsletterForm.reset();
+      }, 2400);
     });
   }
 

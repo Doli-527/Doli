@@ -3,11 +3,22 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Portfolio Presentation — UI/UX &amp; Web Designer</title>
+    <title>DOLI — Aspiring Data Analyst Portfolio</title>
     <meta
       name="description"
-      content="UI/UX Designer and Web Designer portfolio presentation with smooth scroll-based portrait animation."
+      content="Portfolio of DOLI, an aspiring Data Analyst and third-year B.Tech CSE (Data Science) student at ABES Institute of Technology. Explore Python, SQL, data visualization, machine learning projects, and CodeAlpha internship work."
     />
+    <meta
+      name="keywords"
+      content="DOLI, Data Analyst, Aspiring Data Analyst, Data Science, Python, SQL, Pandas, NumPy, Matplotlib, Scikit-learn, Machine Learning, Streamlit, ABESIT, CodeAlpha, Portfolio"
+    />
+    <meta name="author" content="DOLI" />
+    <meta property="og:title" content="DOLI — Aspiring Data Analyst Portfolio" />
+    <meta
+      property="og:description"
+      content="B.Tech CSE (Data Science) student at ABESIT showcasing data analytics, visualization, machine learning projects, and CodeAlpha internship work."
+    />
+    <meta property="og:type" content="website" />
     <link rel="preload" as="image" href="./frames/frame_0001.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -27,42 +38,60 @@
     <!-- Subtle hairline scroll progress bar -->
     <div class="scroll-progress" aria-hidden="true"></div>
 
+    <!-- Compact floating frosted navigation -->
+    <header class="site-nav-wrap">
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a class="nav-brand" href="#top" aria-label="DOLI home">DOLI</a>
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#internship">Internship</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
     <!-- Main Portfolio Content layered over the animated background -->
     <main class="portfolio">
       <!-- 1. HERO SECTION -->
       <section class="hero" aria-label="Introduction">
         <div class="hero-content">
           <p class="hero-eyebrow">
-            <span>Designing Beautiful Digital Experiences</span>
+            <span>Data Science &amp; Analytics Portfolio</span>
             <svg class="sparkle-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
               <path d="M12 2c.6 5.2 4.8 9.4 10 10-5.2.6-9.4 4.8-10 10-.6-5.2-4.8-9.4-10-10 5.2-.6 9.4-4.8 10-10Z" />
             </svg>
           </p>
 
           <h1 class="hero-title">
-            <span class="hero-title-main">PORTFOLIO</span>
+            <span class="hero-title-main">DOLI</span>
             <span class="hero-script-row">
-              <span class="hero-script">Presentation</span>
-              <svg class="hero-heart" viewBox="0 0 36 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M18 28.5C15 25.5 4.5 18.8 4.5 11.2 4.5 6.8 8 3.5 12.1 3.5c2.6 0 4.6 1.4 5.9 3.6 1.3-2.2 3.3-3.6 5.9-3.6 4.1 0 7.6 3.3 7.6 7.7 0 7.6-10.5 14.3-13.5 17.3Z" />
+              <span class="hero-script">Portfolio</span>
+              <svg class="hero-spark" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M6 25h20" />
+                <path d="M10 25v-7m6 7V11m6 14v-10" />
+                <circle cx="10" cy="14" r="1.6" fill="currentColor" stroke="none" />
+                <circle cx="16" cy="7" r="1.6" fill="currentColor" stroke="none" />
+                <circle cx="22" cy="11" r="1.6" fill="currentColor" stroke="none" />
               </svg>
             </span>
           </h1>
 
-          <p class="hero-role">UI/UX Designer &amp; Web Designer</p>
+          <p class="hero-role">Aspiring Data Analyst</p>
 
           <p class="hero-summary">
-            I create human-centered digital experiences that are visually stunning, intuitive, and purpose-driven.
+            Third-year B.Tech Computer Science Engineering (Data Science) student at ABES Institute of Technology, turning raw data into meaningful insights with Python, SQL, and machine learning.
           </p>
 
           <div class="hero-cta-row">
-            <a class="hero-link" href="#case-studies">
-              <span>View Case Studies</span>
+            <a class="hero-link" href="#projects">
+              <span>View Projects</span>
               <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <path d="M4 10h12m0 0-4.5-4.5M16 10l-4.5 4.5" />
               </svg>
             </a>
-            <a class="hero-ghost-link" href="#contact">Let’s Talk</a>
+            <a class="hero-ghost-link" href="#contact">Get in Touch</a>
           </div>
         </div>
 
@@ -77,431 +106,619 @@
             </defs>
             <text>
               <textPath href="#heroStampPath" startOffset="0%">
-                DESIGN WITH PURPOSE • BRING IDEAS TO LIFE •
+                DATA ANALYTICS • PYTHON • SQL • INSIGHTS •
               </textPath>
             </text>
           </svg>
-          <svg class="stamp-center" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M16 26V13" />
-            <path d="M16 13c-3.5-1-6-4-5.5-7.5 3.5-.5 6.5 2 7.5 5.5" />
-            <path d="M16 16c3.5-1 6-4 5.5-7.5-3.5-.5-6.5 2-7.5 5.5" />
-            <path d="M16 21c-2.5-.5-4.5-2.2-5-4.8" />
-            <path d="M16 21c2.5-.5 4.5-2.2 5-4.8" />
+          <svg class="stamp-center" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5 25h22" />
+            <path d="M9 25v-6m7 6V12m7 13V8" />
+            <path d="M9 14l7-6 7-3" />
           </svg>
         </div>
 
-        <a class="scroll-cue" href="#about" aria-label="Scroll down to Hello section">
+        <a class="scroll-cue" href="#about" aria-label="Scroll down to About Me section">
           <span class="scroll-cue-label">Scroll to explore</span>
           <span class="scroll-cue-line" aria-hidden="true"></span>
         </a>
       </section>
 
-      <!-- 2. HELLO! + SERVICES -->
-      <section class="section intro-grid" id="about" aria-label="About and Services">
+      <!-- 2. ABOUT ME + EDUCATION & FOCUS -->
+      <section class="section intro-grid" id="about" aria-label="About Me and Education">
         <!-- Dark Plum "Hello!" Card -->
         <article class="card card-plum hello-card reveal">
           <div class="hello-pattern" aria-hidden="true"></div>
           <div class="hello-left">
             <h2 class="script-heading">Hello!</h2>
             <p class="hello-text">
-              I’m a UI/UX Designer and Web Designer passionate about crafting interfaces that connect brands with people. With a blend of strategy, creativity, and empathy — I turn ideas into meaningful digital solutions.
+              I am a third-year Computer Science Engineering student specializing in Data Science at ABES Institute of Technology. I am passionate about data analytics, Python programming, data visualization and machine learning. I enjoy transforming raw data into meaningful insights and building practical projects that solve real-world problems. I am continuously learning and improving my technical skills to grow as a Data Analyst.
             </p>
           </div>
 
           <div class="hello-divider" aria-hidden="true"></div>
 
-          <ul class="hello-facts" aria-label="Designer highlights">
+          <ul class="hello-facts" aria-label="Profile highlights">
             <li class="fact-item">
               <span class="fact-icon" aria-hidden="true">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-                  <circle cx="12" cy="8.5" r="3.5" />
-                  <path d="M5.5 19.5c1.3-3.4 3.8-5 6.5-5s5.2 1.6 6.5 5" />
+                  <path d="m2 9 10-5 10 5-10 5-10-5Z" />
+                  <path d="M6 11v5c0 1.8 2.7 3 6 3s6-1.2 6-3v-5" />
                 </svg>
               </span>
               <span class="fact-copy">
-                <strong>5+ Years</strong>
-                <span>Experience</span>
+                <strong>B.Tech CSE</strong>
+                <span>Data Science</span>
               </span>
             </li>
             <li class="fact-item">
               <span class="fact-icon" aria-hidden="true">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M12 21s-6-5.2-6-10a6 6 0 1 1 12 0c0 4.8-6 10-6 10Z" />
-                  <circle cx="12" cy="11" r="2.2" />
+                  <path d="M4 21h16M5 21V8l7-4 7 4v13" />
+                  <path d="M9 12h1m4 0h1M9 16h1m4 0h1" />
                 </svg>
               </span>
               <span class="fact-copy">
-                <strong>Based in</strong>
-                <span>Worldwide</span>
+                <strong>ABESIT</strong>
+                <span>3rd Year Student</span>
               </span>
             </li>
             <li class="fact-item">
               <span class="fact-icon" aria-hidden="true">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M12 19.6c-1.8-1.6-7-5.4-7-10.2a4 4 0 0 1 7-2.6 4 4 0 0 1 7 2.6c0 4.8-5.2 8.6-7 10.2Z" />
+                  <path d="M4 20h16" />
+                  <path d="M7 16v-4m5 4V8m5 8v-6" />
                 </svg>
               </span>
               <span class="fact-copy">
-                <strong>Design is</strong>
-                <span>my passion</span>
+                <strong>Aspiring</strong>
+                <span>Data Analyst</span>
               </span>
             </li>
           </ul>
         </article>
 
-        <!-- Blush-Ivory "Services" Card -->
-        <article class="card card-ivory services-card reveal" aria-labelledby="services-heading">
+        <!-- Blush-Ivory "Education & Focus" Card -->
+        <article class="card card-ivory focus-card reveal" aria-labelledby="education-heading">
           <div class="section-header compact">
-            <span class="eyebrow-pill">What I Do</span>
-            <h2 class="serif-heading" id="services-heading">Services</h2>
+            <span class="eyebrow-pill">Academic Profile</span>
+            <h2 class="serif-heading" id="education-heading">Education &amp; Focus</h2>
           </div>
 
           <ul class="services-list">
             <li class="service-item">
               <span class="service-icon" aria-hidden="true">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="m14.5 5.5 4 4" />
-                  <path d="M6 18l3.5-.8L18.7 8a1.8 1.8 0 0 0-2.6-2.6L6.8 14.5 6 18Z" />
-                  <path d="M4 20h16" />
+                  <path d="m2 9 10-5 10 5-10 5-10-5Z" />
+                  <path d="M6 11v5c0 1.8 2.7 3 6 3s6-1.2 6-3v-5" />
                 </svg>
               </span>
               <div>
-                <h3>UI/UX Design</h3>
-                <p>User research, wireframing, prototyping &amp; testing</p>
+                <h3>ABES Institute of Technology</h3>
+                <p>B.Tech in Computer Science Engineering (Data Science) · 3rd Year</p>
               </div>
             </li>
             <li class="service-item">
               <span class="service-icon" aria-hidden="true">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-                  <rect x="3" y="4.5" width="13" height="10" rx="2" />
-                  <path d="M6.5 18h6" />
-                  <rect x="17" y="8.5" width="4.5" height="9.5" rx="1.2" />
+                  <ellipse cx="12" cy="6" rx="7" ry="3" />
+                  <path d="M5 6v6c0 1.7 3.1 3 7 3s7-1.3 7-3V6" />
+                  <path d="M5 12v6c0 1.7 3.1 3 7 3s7-1.3 7-3v-6" />
                 </svg>
               </span>
               <div>
-                <h3>Web Design</h3>
-                <p>Modern, responsive websites that convert</p>
+                <h3>Data Analysis &amp; SQL</h3>
+                <p>Cleaning, querying, and exploring datasets using Python, SQL, Pandas &amp; NumPy</p>
               </div>
             </li>
             <li class="service-item">
               <span class="service-icon" aria-hidden="true">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M12 3.8l2.5 5 5.5.8-4 3.9.9 5.5-4.9-2.6-4.9 2.6.9-5.5-4-3.9 5.5-.8 2.5-5Z" />
+                  <path d="M4 19h16" />
+                  <path d="M7 15v-4m5 4V7m5 8v-6" />
                 </svg>
               </span>
               <div>
-                <h3>Branding</h3>
-                <p>Visual identity, logo design &amp; brand guidelines</p>
+                <h3>Data Visualization</h3>
+                <p>Exploring patterns and presenting clear visual stories with Matplotlib</p>
               </div>
             </li>
             <li class="service-item">
               <span class="service-icon" aria-hidden="true">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-                  <rect x="5" y="5" width="14" height="14" rx="2.5" />
-                  <path d="M9 1v3m6-3v3M9 20v3m6-3v3M1 9h3m-3 6h3m16-6h3m-3 6h3" />
-                  <circle cx="12" cy="12" r="2.2" />
+                  <circle cx="12" cy="6" r="2.5" />
+                  <circle cx="6" cy="18" r="2.5" />
+                  <circle cx="18" cy="18" r="2.5" />
+                  <path d="M10.8 8.2 7.2 15.8m6-7.6 3.6 7.6M8.5 18h7" />
                 </svg>
               </span>
               <div>
-                <h3>Digital Design</h3>
-                <p>Social media design, banners, presentations &amp; more</p>
+                <h3>Machine Learning</h3>
+                <p>Practical classification and regression models with Scikit-learn</p>
               </div>
             </li>
           </ul>
         </article>
       </section>
 
-      <!-- 3. SELECTED WORK — PROJECT CASE STUDIES -->
-      <section class="section card card-ivory work-panel reveal" id="case-studies" aria-labelledby="work-heading">
-        <div class="section-header">
-          <span class="eyebrow-pill">Selected Work</span>
-          <h2 class="serif-heading heading-with-sparkle" id="work-heading">
-            Project Case Studies
-            <svg class="sparkle-icon small" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-              <path d="M12 2c.6 5.2 4.8 9.4 10 10-5.2.6-9.4 4.8-10 10-.6-5.2-4.8-9.4-10-10 5.2-.6 9.4-4.8 10-10Z" />
-            </svg>
-          </h2>
+      <!-- 3. TECHNICAL SKILLS -->
+      <section class="section card card-ivory skills-panel reveal" id="skills" aria-labelledby="skills-heading">
+        <div class="section-header skills-header">
+          <div>
+            <span class="eyebrow-pill">Technical Toolkit</span>
+            <h2 class="serif-heading heading-with-sparkle" id="skills-heading">
+              Technical Skills
+              <svg class="sparkle-icon small" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2c.6 5.2 4.8 9.4 10 10-5.2.6-9.4 4.8-10 10-.6-5.2-4.8-9.4-10-10 5.2-.6 9.4-4.8 10-10Z" />
+              </svg>
+            </h2>
+          </div>
+          <p class="section-sub">
+            Core languages, analytics libraries, machine learning concepts, and developer tools I work with.
+          </p>
         </div>
 
-        <div class="case-grid">
-          <!-- Case Study 01: Wellness Studio -->
-          <article class="case-card reveal">
-            <button
-              class="case-card-trigger"
-              type="button"
-              data-case-id="wellness"
-              aria-label="Open Wellness Studio case study details"
-            >
-              <div class="case-media mockup-wellness">
-                <span class="case-num">01</span>
-                <div class="mock-laptop" aria-hidden="true">
-                  <div class="mock-laptop-screen">
-                    <div class="wl-nav">
-                      <span class="wl-brand">WELLNESS</span>
-                      <span class="wl-dots"><i></i><i></i><i></i></span>
-                    </div>
-                    <div class="wl-hero">
-                      <div class="wl-copy">
-                        <span class="wl-pill">HOLISTIC</span>
-                        <strong>Breathe &amp; Balance</strong>
-                        <span class="wl-cta">Book Session</span>
-                      </div>
-                      <div class="wl-arch">
-                        <svg viewBox="0 0 60 72" fill="none">
-                          <circle cx="30" cy="18" r="7" fill="#5e3343" />
-                          <path d="M14 58c4-11 9-19 16-24 7 5 12 13 16 24" fill="#5e3343" />
-                          <path d="M10 35c7 2 14-3 20-9 6 6 13 11 20 9" stroke="#5e3343" stroke-width="3.2" stroke-linecap="round" />
-                          <path d="M12 58h36" stroke="#c88d7b" stroke-width="2" stroke-linecap="round" />
-                        </svg>
-                      </div>
-                    </div>
-                  </div>
-                  <div class="mock-laptop-base"></div>
-                </div>
-                <div class="mock-phone mini-wellness" aria-hidden="true">
-                  <div class="mp-notch"></div>
-                  <div class="mp-body">
-                    <span class="wl-mini-title">Calm Studio</span>
-                    <div class="mp-arch"></div>
-                    <span class="mp-line wide"></span>
-                    <span class="mp-line short"></span>
-                  </div>
-                </div>
-              </div>
-
-              <div class="case-body">
-                <h3>Wellness Studio</h3>
-                <p class="case-cat">Website Design</p>
-                <p class="case-desc">A calming, elegant website for a holistic wellness brand.</p>
-                <div class="case-footer">
-                  <span class="case-role">Role: UI/UX Design, Web Design</span>
-                  <span class="case-arrow" aria-hidden="true">↗</span>
-                </div>
-              </div>
-            </button>
+        <div class="skills-grid">
+          <article class="skill-card reveal">
+            <div class="skill-card-head">
+              <span class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="m8 9-4 3 4 3m8-6 4 3-4 3m-3-9-2 12" />
+                </svg>
+              </span>
+              <h3>Programming</h3>
+            </div>
+            <ul class="skill-tags" aria-label="Programming skills">
+              <li>Python</li>
+              <li>SQL</li>
+            </ul>
           </article>
 
-          <!-- Case Study 02: FinTrack App -->
-          <article class="case-card reveal">
-            <button
-              class="case-card-trigger"
-              type="button"
-              data-case-id="fintrack"
-              aria-label="Open FinTrack App case study details"
-            >
-              <div class="case-media mockup-fintrack">
-                <span class="case-num">02</span>
-                <div class="ft-float ft-left" aria-hidden="true">
-                  <span class="ft-label">Savings</span>
-                  <strong>+24%</strong>
-                  <div class="ft-bars">
-                    <i style="height: 38%"></i>
-                    <i style="height: 62%"></i>
-                    <i style="height: 48%"></i>
-                    <i style="height: 85%"></i>
-                  </div>
-                </div>
-
-                <div class="mock-phone ft-phone" aria-hidden="true">
-                  <div class="mp-notch"></div>
-                  <div class="ft-screen">
-                    <span class="ft-top-label">FinTrack Balance</span>
-                    <strong class="ft-amount">$12,480</strong>
-                    <div class="ft-ring-row">
-                      <div class="ft-donut"></div>
-                      <div class="ft-legend">
-                        <span><i></i>Needs</span>
-                        <span><i class="alt"></i>Goals</span>
-                      </div>
-                    </div>
-                    <div class="ft-mini-card">
-                      <span>Monthly Goal</span>
-                      <div class="ft-meter"><i style="width: 74%"></i></div>
-                    </div>
-                  </div>
-                </div>
-
-                <div class="ft-float ft-right" aria-hidden="true">
-                  <span class="ft-label">Spent</span>
-                  <strong>$1,840</strong>
-                  <span class="ft-pill">On track</span>
-                </div>
-              </div>
-
-              <div class="case-body">
-                <h3>FinTrack App</h3>
-                <p class="case-cat">Mobile App Design</p>
-                <p class="case-desc">Personal finance app that simplifies money management.</p>
-                <div class="case-footer">
-                  <span class="case-role">Role: UI/UX Design, Prototyping</span>
-                  <span class="case-arrow" aria-hidden="true">↗</span>
-                </div>
-              </div>
-            </button>
+          <article class="skill-card reveal">
+            <div class="skill-card-head">
+              <span class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="4" width="18" height="16" rx="2" />
+                  <path d="M3 10h18M9 10v10M15 10v10" />
+                </svg>
+              </span>
+              <h3>Data Analysis</h3>
+            </div>
+            <ul class="skill-tags" aria-label="Data Analysis skills">
+              <li>Pandas</li>
+              <li>NumPy</li>
+            </ul>
           </article>
 
-          <!-- Case Study 03: Bloom & Co. -->
-          <article class="case-card case-card-wide reveal">
-            <button
-              class="case-card-trigger"
-              type="button"
-              data-case-id="bloom"
-              aria-label="Open Bloom & Co. case study details"
-            >
-              <div class="case-media mockup-bloom">
-                <span class="case-num">03</span>
-                <div class="bl-frame" aria-hidden="true">
-                  <div class="bl-frame-inner">
-                    <span class="bl-wordmark">Bloom &amp; Co.</span>
-                    <span class="bl-sub">FLORAL &amp; LIFESTYLE</span>
-                  </div>
-                </div>
+          <article class="skill-card reveal">
+            <div class="skill-card-head">
+              <span class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 20h16" />
+                  <path d="M6 15l4-5 4 3 4-6" />
+                  <circle cx="10" cy="10" r="1.2" fill="currentColor" />
+                  <circle cx="14" cy="13" r="1.2" fill="currentColor" />
+                </svg>
+              </span>
+              <h3>Data Visualization</h3>
+            </div>
+            <ul class="skill-tags" aria-label="Data Visualization skills">
+              <li>Matplotlib</li>
+            </ul>
+          </article>
 
-                <div class="bl-card" aria-hidden="true">
-                  <svg class="bl-botanical" viewBox="0 0 36 48" fill="none" stroke="#d99482" stroke-width="1.3">
-                    <path d="M18 44V14" />
-                    <path d="M18 28c-6 0-10-4-10-10 6 0 10 4 10 10Z" />
-                    <path d="M18 22c6 0 10-4 10-10-6 0-10 4-10 10Z" />
-                  </svg>
-                  <span class="bl-card-name">Bloom &amp; Co.</span>
-                </div>
+          <article class="skill-card skill-card-wide reveal">
+            <div class="skill-card-head">
+              <span class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="5.5" r="2.2" />
+                  <circle cx="5.5" cy="17.5" r="2.2" />
+                  <circle cx="18.5" cy="17.5" r="2.2" />
+                  <path d="M10.7 7.3 6.8 15.6m6.5-8.3 3.9 8.3M7.7 17.5h8.6" />
+                </svg>
+              </span>
+              <h3>Machine Learning</h3>
+            </div>
+            <ul class="skill-tags" aria-label="Machine Learning skills">
+              <li>Scikit-learn</li>
+              <li>Decision Tree</li>
+              <li>Classification</li>
+              <li>Regression</li>
+            </ul>
+          </article>
 
-                <div class="bl-notebook" aria-hidden="true">
-                  <span class="bl-ribbon"></span>
-                  <span class="bl-nb-line"></span>
-                  <span class="bl-nb-line short"></span>
-                  <span class="bl-nb-line"></span>
-                </div>
-              </div>
-
-              <div class="case-body">
-                <h3>Bloom &amp; Co.</h3>
-                <p class="case-cat">Brand Identity</p>
-                <p class="case-desc">Brand identity for a boutique floral &amp; lifestyle brand.</p>
-                <div class="case-footer">
-                  <span class="case-role">Role: Branding, Visual Identity</span>
-                  <span class="case-arrow" aria-hidden="true">↗</span>
-                </div>
-              </div>
-            </button>
+          <article class="skill-card reveal">
+            <div class="skill-card-head">
+              <span class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="3" />
+                  <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.01a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.01a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1Z" />
+                </svg>
+              </span>
+              <h3>Tools</h3>
+            </div>
+            <ul class="skill-tags" aria-label="Developer tools">
+              <li>Streamlit</li>
+              <li>Git</li>
+              <li>GitHub</li>
+            </ul>
           </article>
         </div>
       </section>
 
-      <!-- 4. RESULTS + KIND WORDS -->
-      <section class="section card card-ivory impact-panel reveal" aria-label="Results and Testimonial">
-        <div class="results-col">
-          <span class="eyebrow-pill">Impact That Matters</span>
-          <h2 class="serif-heading">Results</h2>
+      <!-- 4. INTERNSHIP EXPERIENCE -->
+      <section class="section card card-plum internship-panel reveal" id="internship" aria-labelledby="internship-heading">
+        <div class="internship-pattern" aria-hidden="true"></div>
 
-          <ul class="stats-grid" aria-label="Impact statistics">
-            <li class="stat-item">
-              <span class="stat-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-                  <circle cx="12" cy="12" r="8" />
-                  <path d="M9 12.5 11 14.5l4.2-4.5" />
-                </svg>
-              </span>
-              <strong class="stat-value" data-target="50" data-suffix="+">50+</strong>
-              <span class="stat-label">Projects Completed</span>
-            </li>
+        <div class="internship-head">
+          <div>
+            <span class="eyebrow-pill pill-peach">Experience</span>
+            <h2 class="serif-heading heading-light" id="internship-heading">Internship Experience</h2>
+          </div>
+          <div class="internship-role-badge">
+            <strong>Data Science Intern</strong>
+            <span>CodeAlpha</span>
+          </div>
+        </div>
 
-            <li class="stat-item">
-              <span class="stat-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-                  <circle cx="12" cy="12" r="8" />
-                  <path d="M8.8 14s1.3 2 3.2 2 3.2-2 3.2-2" />
-                  <circle cx="9.5" cy="10" r=".7" fill="currentColor" />
-                  <circle cx="14.5" cy="10" r=".7" fill="currentColor" />
-                </svg>
-              </span>
-              <strong class="stat-value" data-target="98" data-suffix="%">98%</strong>
-              <span class="stat-label">Client Satisfaction</span>
-            </li>
+        <p class="internship-intro">
+          Hands-on internship experience applying Python, data preprocessing, exploratory analysis, data visualization, and supervised machine learning to practical datasets.
+        </p>
 
-            <li class="stat-item">
-              <span class="stat-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="m14.5 9.5-5 5" />
-                  <path d="M12.5 4.5c3.5-.5 6.5 1 7 4.5-.2 2.5-1.6 5.2-4 7.5L12 19l-2.5-2.5c-2.4-2.3-3.8-5-4-7.5.5-3.5 3.5-5 7-4.5Z" />
-                </svg>
-              </span>
-              <strong class="stat-value" data-target="3" data-suffix="x">3x</strong>
-              <span class="stat-label">Avg. Increase in User Engagement</span>
-            </li>
+        <div class="internship-grid">
+          <article class="intern-card">
+            <span class="intern-num">01</span>
+            <h3>Iris Flower Classification</h3>
+            <p>
+              Implemented <strong>Decision Tree Classification</strong> on the Iris dataset using a split of <strong>120 training samples</strong> and <strong>30 testing samples</strong>, achieving a recorded accuracy of <strong>1.0 (100%)</strong> on this particular test split.
+            </p>
+            <a
+              class="intern-repo-link"
+              href="https://github.com/Doli-527/CodeAlpha_Iris_Classification"
+              target="_blank"
+              rel="noreferrer"
+            >
+              View on GitHub <span aria-hidden="true">↗</span>
+            </a>
+          </article>
+
+          <article class="intern-card">
+            <span class="intern-num">02</span>
+            <h3>Unemployment Analysis</h3>
+            <p>
+              Explored unemployment data to inspect patterns and trends, building clear visualizations using Python, Pandas, NumPy, and Matplotlib.
+            </p>
+            <a
+              class="intern-repo-link"
+              href="https://github.com/Doli-527/CodeAlpha_Unemployment_Analysis"
+              target="_blank"
+              rel="noreferrer"
+            >
+              View on GitHub <span aria-hidden="true">↗</span>
+            </a>
+          </article>
+
+          <article class="intern-card">
+            <span class="intern-num">03</span>
+            <h3>Car Price Prediction</h3>
+            <p>
+              Developed a supervised regression model in Scikit-learn to predict car prices from relevant vehicle attributes.
+            </p>
+            <a
+              class="intern-repo-link"
+              href="https://github.com/Doli-527/CodeAlpha_Car_Price_Prediction"
+              target="_blank"
+              rel="noreferrer"
+            >
+              View on GitHub <span aria-hidden="true">↗</span>
+            </a>
+          </article>
+        </div>
+
+        <div class="internship-tech">
+          <span class="tech-label">Technologies Used</span>
+          <ul class="skill-tags tags-dark">
+            <li>Python</li>
+            <li>Pandas</li>
+            <li>NumPy</li>
+            <li>Matplotlib</li>
+            <li>Scikit-learn</li>
           </ul>
         </div>
+      </section>
 
-        <div class="impact-divider" aria-hidden="true"></div>
-
-        <div class="testimonial-col">
-          <div class="testimonial-copy">
-            <span class="eyebrow-pill">Kind Words</span>
-            <blockquote class="testimonial-quote">
-              “Working with her was an absolute pleasure. She understood our vision perfectly and delivered beyond expectations.”
-            </blockquote>
-            <p class="testimonial-author">
-              <strong>— Sarah L.</strong>
-              <span>Founder, Bloom &amp; Co.</span>
-            </p>
+      <!-- 5. PROJECTS SHOWCASE -->
+      <section class="section card card-ivory work-panel reveal" id="projects" aria-labelledby="projects-heading">
+        <div class="section-header projects-header">
+          <div>
+            <span class="eyebrow-pill">Featured Work</span>
+            <h2 class="serif-heading heading-with-sparkle" id="projects-heading">
+              Projects
+              <svg class="sparkle-icon small" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2c.6 5.2 4.8 9.4 10 10-5.2.6-9.4 4.8-10 10-.6-5.2-4.8-9.4-10-10 5.2-.6 9.4-4.8 10-10Z" />
+              </svg>
+            </h2>
           </div>
+          <p class="section-sub">
+            A full-stack safety monitoring system alongside practical data analysis and machine learning projects.
+          </p>
+        </div>
 
-          <div class="testimonial-avatar-wrap">
-            <div class="avatar-dots" aria-hidden="true"></div>
-            <div class="testimonial-avatar" role="img" aria-label="Portrait monogram for Sarah L., Founder of Bloom & Co.">
-              <span>SL</span>
+        <!-- Flagship Major Full-Stack Project: YatraLok -->
+        <article class="flagship-card reveal">
+          <div class="flagship-media mockup-yatralok" aria-hidden="true">
+            <span class="case-num">01</span>
+            <span class="flagship-badge">Major Full-Stack Project</span>
+
+            <div class="yl-shell">
+              <div class="yl-topbar">
+                <span class="yl-brand">YatraLok</span>
+                <span class="yl-status"><i></i> Monitoring Active</span>
+              </div>
+              <div class="yl-body">
+                <div class="yl-map">
+                  <svg viewBox="0 0 180 110" fill="none">
+                    <path d="M0 30 Q45 10 90 40 T180 25" stroke="rgba(180,87,66,0.22)" stroke-width="1.5" />
+                    <path d="M0 72 Q55 48 110 78 T180 62" stroke="rgba(70,32,50,0.14)" stroke-width="1.5" />
+                    <path d="M28 84 C55 58, 92 66, 118 34 S152 38, 160 24" stroke="#e88b73" stroke-width="2.4" stroke-dasharray="4 3" stroke-linecap="round" />
+                    <circle cx="28" cy="84" r="5" fill="#462032" />
+                    <circle cx="118" cy="34" r="9" fill="rgba(232,139,115,0.26)" />
+                    <circle cx="118" cy="34" r="4.5" fill="#e88b73" />
+                    <circle cx="160" cy="24" r="4" fill="#462032" />
+                  </svg>
+                  <span class="yl-map-tag">GPS Live Trace</span>
+                </div>
+                <div class="yl-side">
+                  <div class="yl-tile">
+                    <small>Digital ID</small>
+                    <strong>Verified</strong>
+                  </div>
+                  <div class="yl-tile sos">
+                    <small>Emergency</small>
+                    <strong>SOS Alert</strong>
+                  </div>
+                  <div class="yl-tile">
+                    <small>AI/ML Layer</small>
+                    <strong>Risk Check</strong>
+                  </div>
+                </div>
+              </div>
             </div>
           </div>
+
+          <div class="flagship-content">
+            <p class="case-cat">Full-Stack · Safety &amp; AI/ML Platform</p>
+            <h3>YatraLok</h3>
+            <p class="flagship-subtitle">
+              Smart Tourist Safety Monitoring &amp; Incident Response System
+            </p>
+            <p class="case-desc">
+              A smart tourist safety platform designed to improve tourist security through digital tourist identification, GPS-based location tracking, emergency SOS alerts, police response management and AI/ML-based risk assessment.
+            </p>
+
+            <ul class="feature-list" aria-label="YatraLok key features">
+              <li>Digital Tourist ID</li>
+              <li>Emergency SOS Alert System</li>
+              <li>GPS Location Tracking</li>
+              <li>Police and Admin Dashboard</li>
+              <li>AI/ML-Based Risk Assessment</li>
+              <li>Incident Lifecycle Monitoring</li>
+              <li>Emergency Response Management</li>
+            </ul>
+
+            <ul class="tech-tags" aria-label="YatraLok technologies">
+              <li>React</li>
+              <li>React Native</li>
+              <li>Python</li>
+              <li>AI/ML</li>
+              <li>Backend</li>
+            </ul>
+
+            <div class="project-actions">
+              <button class="btn-plum" type="button" data-project-id="yatralok">
+                View Project Details
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Secondary 3-Column Project Grid -->
+        <div class="case-grid">
+          <!-- Project 02: Iris Flower Classification -->
+          <article class="case-card reveal">
+            <div class="case-media mockup-iris" aria-hidden="true">
+              <span class="case-num">02</span>
+              <div class="iris-viz">
+                <div class="tree-svg-wrap">
+                  <svg viewBox="0 0 210 120" fill="none">
+                    <line x1="105" y1="24" x2="52" y2="62" stroke="#c88d7b" stroke-width="1.8" />
+                    <line x1="105" y1="24" x2="158" y2="62" stroke="#c88d7b" stroke-width="1.8" />
+                    <line x1="158" y1="62" x2="128" y2="98" stroke="#c88d7b" stroke-width="1.6" />
+                    <line x1="158" y1="62" x2="188" y2="98" stroke="#c88d7b" stroke-width="1.6" />
+                    <rect x="75" y="10" width="60" height="24" rx="12" fill="#462032" />
+                    <text x="105" y="25" text-anchor="middle" fill="#fff6f3" font-size="8" font-family="Plus Jakarta Sans, sans-serif">Petal Len</text>
+                    <rect x="26" y="52" width="52" height="22" rx="11" fill="#f29d87" />
+                    <text x="52" y="66" text-anchor="middle" fill="#fff" font-size="7.5" font-weight="700" font-family="Plus Jakarta Sans, sans-serif">Setosa</text>
+                    <rect x="128" y="52" width="60" height="22" rx="11" fill="#fff9f7" stroke="#c88d7b" />
+                    <text x="158" y="66" text-anchor="middle" fill="#462032" font-size="7.5" font-family="Plus Jakarta Sans, sans-serif">Petal Wid</text>
+                    <rect x="100" y="90" width="54" height="20" rx="10" fill="#fbd9cf" />
+                    <text x="127" y="103" text-anchor="middle" fill="#462032" font-size="6.8" font-weight="600" font-family="Plus Jakarta Sans, sans-serif">Versicolor</text>
+                    <rect x="160" y="90" width="46" height="20" rx="10" fill="#462032" />
+                    <text x="183" y="103" text-anchor="middle" fill="#fbd9cf" font-size="6.8" font-weight="600" font-family="Plus Jakarta Sans, sans-serif">Virginica</text>
+                  </svg>
+                </div>
+                <span class="mini-caption">Decision Tree Classifier</span>
+              </div>
+            </div>
+
+            <div class="case-body">
+              <p class="case-cat">Machine Learning · Classification</p>
+              <h3>Iris Flower Classification</h3>
+              <p class="case-desc">
+                A machine learning classification project that predicts Iris flower species using the Decision Tree algorithm.
+              </p>
+
+              <ul class="tech-tags" aria-label="Iris Flower Classification technologies">
+                <li>Python</li>
+                <li>Scikit-learn</li>
+                <li>Pandas</li>
+                <li>NumPy</li>
+              </ul>
+
+              <div class="case-footer">
+                <button class="text-action-btn" type="button" data-project-id="iris">
+                  Details
+                </button>
+                <a
+                  class="repo-link"
+                  href="https://github.com/Doli-527/CodeAlpha_Iris_Classification"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  GitHub <span aria-hidden="true">↗</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 03: Unemployment Analysis -->
+          <article class="case-card reveal">
+            <div class="case-media mockup-unemp" aria-hidden="true">
+              <span class="case-num">03</span>
+              <div class="chart-card">
+                <div class="chart-card-head">
+                  <span>Trend Exploration</span>
+                  <span class="chart-dot"></span>
+                </div>
+                <svg class="trend-svg" viewBox="0 0 180 86" fill="none">
+                  <path d="M12 72H168" stroke="rgba(70,32,50,0.14)" stroke-width="1" />
+                  <path d="M12 48H168" stroke="rgba(70,32,50,0.08)" stroke-width="1" stroke-dasharray="3 3" />
+                  <path d="M12 24H168" stroke="rgba(70,32,50,0.08)" stroke-width="1" stroke-dasharray="3 3" />
+                  <path d="M16 62 L44 54 L72 20 L100 36 L128 44 L160 32 L160 72 L16 72 Z" fill="rgba(242,157,135,0.28)" />
+                  <path d="M16 62 L44 54 L72 20 L100 36 L128 44 L160 32" stroke="#e88b73" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+                  <circle cx="72" cy="20" r="3.5" fill="#462032" />
+                  <circle cx="128" cy="44" r="3" fill="#e88b73" />
+                  <circle cx="160" cy="32" r="3.5" fill="#462032" />
+                </svg>
+                <span class="mini-caption">Matplotlib Trend Visual</span>
+              </div>
+            </div>
+
+            <div class="case-body">
+              <p class="case-cat">Data Analysis · Visualization</p>
+              <h3>Unemployment Analysis</h3>
+              <p class="case-desc">
+                A data analysis project focused on exploring unemployment trends and visualizing patterns using Python.
+              </p>
+
+              <ul class="tech-tags" aria-label="Unemployment Analysis technologies">
+                <li>Python</li>
+                <li>Pandas</li>
+                <li>NumPy</li>
+                <li>Matplotlib</li>
+              </ul>
+
+              <div class="case-footer">
+                <button class="text-action-btn" type="button" data-project-id="unemployment">
+                  Details
+                </button>
+                <a
+                  class="repo-link"
+                  href="https://github.com/Doli-527/CodeAlpha_Unemployment_Analysis"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  GitHub <span aria-hidden="true">↗</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 04: Car Price Prediction -->
+          <article class="case-card reveal">
+            <div class="case-media mockup-car" aria-hidden="true">
+              <span class="case-num">04</span>
+              <div class="chart-card">
+                <div class="chart-card-head">
+                  <span>Regression Fit</span>
+                  <span class="chart-dot dark"></span>
+                </div>
+                <svg class="trend-svg" viewBox="0 0 180 86" fill="none">
+                  <path d="M16 72H166" stroke="rgba(70,32,50,0.16)" stroke-width="1" />
+                  <path d="M16 72V12" stroke="rgba(70,32,50,0.16)" stroke-width="1" />
+                  <line x1="22" y1="64" x2="158" y2="18" stroke="#462032" stroke-width="2" stroke-dasharray="4 3" />
+                  <circle cx="32" cy="60" r="3.5" fill="#e88b73" />
+                  <circle cx="52" cy="56" r="3.5" fill="#f29d87" />
+                  <circle cx="72" cy="44" r="3.5" fill="#e88b73" />
+                  <circle cx="96" cy="42" r="3.5" fill="#462032" />
+                  <circle cx="116" cy="28" r="3.5" fill="#e88b73" />
+                  <circle cx="136" cy="29" r="3.5" fill="#f29d87" />
+                  <circle cx="152" cy="18" r="3.5" fill="#462032" />
+                </svg>
+                <span class="mini-caption">Feature Regression Model</span>
+              </div>
+            </div>
+
+            <div class="case-body">
+              <p class="case-cat">Machine Learning · Regression</p>
+              <h3>Car Price Prediction</h3>
+              <p class="case-desc">
+                A machine learning project that predicts car prices using relevant vehicle features and regression techniques.
+              </p>
+
+              <ul class="tech-tags" aria-label="Car Price Prediction technologies">
+                <li>Python</li>
+                <li>Pandas</li>
+                <li>NumPy</li>
+                <li>Scikit-learn</li>
+              </ul>
+
+              <div class="case-footer">
+                <button class="text-action-btn" type="button" data-project-id="carprice">
+                  Details
+                </button>
+                <a
+                  class="repo-link"
+                  href="https://github.com/Doli-527/CodeAlpha_Car_Price_Prediction"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  GitHub <span aria-hidden="true">↗</span>
+                </a>
+              </div>
+            </div>
+          </article>
         </div>
       </section>
 
-      <!-- 5. CONTACT SECTION -->
-      <section class="section contact-grid" id="contact" aria-label="Contact and Newsletter">
+      <!-- 6. CONTACT SECTION -->
+      <section class="section contact-grid" id="contact" aria-label="Contact">
         <div class="card card-ivory contact-card reveal">
           <div class="contact-main">
+            <span class="eyebrow-pill">Contact</span>
             <h2 class="serif-heading contact-heading">
-              Let’s Create<br />
-              <span>Something Amazing</span>
+              Let’s Connect &amp;<br />
+              <span>Collaborate</span>
               <svg class="inline-heart" viewBox="0 0 24 22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <path d="M12 19.5c-2-1.8-8.5-6-8.5-11.2A4.8 4.8 0 0 1 12 5a4.8 4.8 0 0 1 8.5 3.3c0 5.2-6.5 9.4-8.5 11.2Z" />
               </svg>
             </h2>
             <p class="contact-desc">
-              Have a project in mind or just want to say hi? I’d love to hear from you!
+              I am open to Data Analyst internships, entry-level opportunities, and meaningful data projects. Feel free to reach out!
             </p>
 
-            <ul class="contact-list">
-              <li>
-                <span class="contact-icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-                    <rect x="3" y="5" width="18" height="14" rx="2.5" />
-                    <path d="m4 7 8 6 8-6" />
-                  </svg>
-                </span>
-                <button class="copy-email-btn" type="button" data-email="hello@yourstudio.com">
-                  hello@yourstudio.com
-                </button>
-                <span class="copy-status" id="copy-status" role="status" aria-live="polite"></span>
-              </li>
-              <li>
-                <span class="contact-icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-                    <circle cx="12" cy="12" r="9" />
-                    <path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18" />
-                  </svg>
-                </span>
-                <a href="https://example.com" target="_blank" rel="noreferrer">www.yourstudio.com</a>
-              </li>
-              <li>
-                <span class="contact-icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-                    <path d="M12 21s-6-5.2-6-10a6 6 0 1 1 12 0c0 4.8-6 10-6 10Z" />
-                    <circle cx="12" cy="11" r="2.2" />
-                  </svg>
-                </span>
-                <span>Available Worldwide</span>
-              </li>
-            </ul>
+            <div class="contact-cta-group">
+              <a class="btn-coral" href="mailto:choudharydoli4@gmail.com">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="5" width="18" height="14" rx="2.5" />
+                  <path d="m4 7 8 6 8-6" />
+                </svg>
+                <span>Send Email</span>
+              </a>
+              <button class="btn-outline copy-email-btn" type="button" data-email="choudharydoli4@gmail.com">
+                Copy Email
+              </button>
+              <span class="copy-status" id="copy-status" role="status" aria-live="polite"></span>
+            </div>
           </div>
 
           <div class="stamp footer-stamp" aria-hidden="true">
@@ -514,153 +731,60 @@
               </defs>
               <text>
                 <textPath href="#footerStampPath" startOffset="0%">
-                  LET’S BRING • YOUR VISION • TO LIFE •
+                  DOLI • DATA ANALYST • ABESIT •
                 </textPath>
               </text>
             </svg>
-            <span class="footer-stamp-center">YOUR<br /><strong>VISION</strong></span>
+            <span class="footer-stamp-center">OPEN TO<br /><strong>ROLES</strong></span>
           </div>
         </div>
 
-        <div class="contact-right">
-          <!-- Dark Plum "Let's Connect" Card -->
-          <div class="card card-plum connect-card reveal">
-            <h3>Let’s Connect</h3>
-            <ul class="social-grid">
-              <li>
-                <a href="https://instagram.com" target="_blank" rel="noreferrer">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
-                    <rect x="3.5" y="3.5" width="17" height="17" rx="5" />
-                    <circle cx="12" cy="12" r="4" />
-                    <circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none" />
+        <div class="card card-plum connect-card reveal">
+          <h3>Reach Me Directly</h3>
+          <p class="connect-sub">Connect on LinkedIn, explore my repositories on GitHub, or email me directly.</p>
+          <ul class="direct-links">
+            <li>
+              <a href="mailto:choudharydoli4@gmail.com">
+                <span class="direct-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="3" y="5" width="18" height="14" rx="2.5" />
+                    <path d="m4 7 8 6 8-6" />
                   </svg>
-                  <span><strong>Instagram</strong><small>@yourstudio</small></span>
-                </a>
-              </li>
-              <li>
-                <a href="https://behance.net" target="_blank" rel="noreferrer">
-                  <span class="social-glyph" aria-hidden="true">Bē</span>
-                  <span><strong>Behance</strong><small>yourstudio</small></span>
-                </a>
-              </li>
-              <li>
-                <a href="https://linkedin.com" target="_blank" rel="noreferrer">
-                  <span class="social-glyph" aria-hidden="true">in</span>
-                  <span><strong>LinkedIn</strong><small>yourstudio</small></span>
-                </a>
-              </li>
-              <li>
-                <a href="https://dribbble.com" target="_blank" rel="noreferrer">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
-                    <circle cx="12" cy="12" r="8.5" />
-                    <path d="M5.5 8.5c4.5 1 8.5 3.8 11.5 10.5M4.2 14.5c4.2-1.8 9.2-2.2 15.8-.8M16.5 4.8c-1.8 4.2-5 7.2-10 9" />
+                </span>
+                <span class="direct-copy">
+                  <strong>Email</strong>
+                  <small>choudharydoli4@gmail.com</small>
+                </span>
+                <span class="direct-arrow" aria-hidden="true">↗</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://www.linkedin.com/in/dolichoudhary12" target="_blank" rel="noreferrer">
+                <span class="direct-icon" aria-hidden="true">
+                  <span class="social-glyph">in</span>
+                </span>
+                <span class="direct-copy">
+                  <strong>LinkedIn</strong>
+                  <small>Connect professionally</small>
+                </span>
+                <span class="direct-arrow" aria-hidden="true">↗</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/Doli-527" target="_blank" rel="noreferrer">
+                <span class="direct-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M12 2.2A9.8 9.8 0 0 0 8.9 21.3c.5.1.7-.2.7-.5v-1.7c-2.7.6-3.3-1.2-3.3-1.2-.4-1.1-1.1-1.4-1.1-1.4-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.3 1.1 2.9.8.1-.6.3-1.1.6-1.3-2.2-.3-4.5-1.1-4.5-4.9 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.6 0 0 .8-.3 2.7 1a9.4 9.4 0 0 1 4.9 0c1.9-1.3 2.7-1 2.7-1 .5 1.3.2 2.3.1 2.6.6.7 1 1.6 1 2.7 0 3.8-2.3 4.6-4.5 4.9.4.3.7.9.7 1.9v2.8c0 .3.2.6.7.5A9.8 9.8 0 0 0 12 2.2Z" />
                   </svg>
-                  <span><strong>Dribbble</strong><small>yourstudio</small></span>
-                </a>
-              </li>
-            </ul>
-          </div>
-
-          <!-- Blush-Ivory "Stay Inspired" Newsletter Card -->
-          <div class="card card-ivory newsletter-card reveal">
-            <div class="newsletter-head">
-              <div>
-                <h3>Stay Inspired</h3>
-                <p>Get design tips, inspiration, and resources straight to your inbox.</p>
-              </div>
-              <svg class="newsletter-sprig" viewBox="0 0 48 64" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M24 60V10" />
-                <path d="M24 46c-8-1-12-7-12-13 6 0 11 5 12 13Z" />
-                <path d="M24 34c8-1 12-7 12-13-6 0-11 5-12 13Z" />
-                <path d="M24 22c-6-1-9-5-9-10 5 0 8 4 9 10Z" />
-              </svg>
-            </div>
-
-            <form class="newsletter-form" id="newsletter-form" novalidate>
-              <label class="sr-only" for="newsletter-email">Email address</label>
-              <input
-                id="newsletter-email"
-                name="email"
-                type="email"
-                autocomplete="email"
-                placeholder="Your email address"
-                required
-              />
-              <button type="submit">Subscribe</button>
-            </form>
-            <p class="form-feedback" id="newsletter-feedback" role="status" aria-live="polite"></p>
-          </div>
-        </div>
-      </section>
-
-      <!-- 6. CLIENT TESTIMONIALS -->
-      <section class="section card card-ivory testimonials-panel reveal" id="testimonials" aria-labelledby="testimonials-heading">
-        <div class="section-header testimonials-header">
-          <div>
-            <span class="eyebrow-pill">Client Testimonials</span>
-            <h2 class="serif-heading heading-with-sparkle" id="testimonials-heading">
-              Loved by Brands &amp; Founders
-              <svg class="sparkle-icon small" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                <path d="M12 2c.6 5.2 4.8 9.4 10 10-5.2.6-9.4 4.8-10 10-.6-5.2-4.8-9.4-10-10 5.2-.6 9.4-4.8 10-10Z" />
-              </svg>
-            </h2>
-          </div>
-          <p class="testimonials-sub">
-            Kind feedback from teams and founders I’ve partnered with to turn ideas into memorable digital products.
-          </p>
-        </div>
-
-        <div class="testimonials-grid">
-          <article class="t-card reveal">
-            <div class="t-card-top">
-              <div class="t-stars" role="img" aria-label="5 out of 5 stars">★★★★★</div>
-              <span class="t-mark" aria-hidden="true">“</span>
-            </div>
-            <blockquote class="t-quote">
-              “Every interaction felt calm, intentional, and effortless. Online class bookings rose significantly within weeks of launching our redesigned website.”
-            </blockquote>
-            <div class="t-author">
-              <span class="t-avatar mk" aria-hidden="true">MK</span>
-              <div>
-                <strong>Maya K.</strong>
-                <span>Co-Founder, Wellness Studio</span>
-              </div>
-            </div>
-          </article>
-
-          <article class="t-card t-card-featured reveal">
-            <div class="t-card-top">
-              <div class="t-stars" role="img" aria-label="5 out of 5 stars">★★★★★</div>
-              <span class="t-mark" aria-hidden="true">“</span>
-            </div>
-            <blockquote class="t-quote">
-              “She translated complex financial flows into an intuitive mobile experience our users genuinely love returning to every single day.”
-            </blockquote>
-            <div class="t-author">
-              <span class="t-avatar dr" aria-hidden="true">DR</span>
-              <div>
-                <strong>Daniel R.</strong>
-                <span>Product Lead, FinTrack App</span>
-              </div>
-            </div>
-          </article>
-
-          <article class="t-card reveal">
-            <div class="t-card-top">
-              <div class="t-stars" role="img" aria-label="5 out of 5 stars">★★★★★</div>
-              <span class="t-mark" aria-hidden="true">“</span>
-            </div>
-            <blockquote class="t-quote">
-              “A rare balance of strategic thinking and exquisite visual craft. She elevated our brand identity seamlessly from concept to final handoff.”
-            </blockquote>
-            <div class="t-author">
-              <span class="t-avatar em" aria-hidden="true">EM</span>
-              <div>
-                <strong>Elena M.</strong>
-                <span>Creative Director, Atelier North</span>
-              </div>
-            </div>
-          </article>
+                </span>
+                <span class="direct-copy">
+                  <strong>GitHub</strong>
+                  <small>github.com/Doli-527</small>
+                </span>
+                <span class="direct-arrow" aria-hidden="true">↗</span>
+              </a>
+            </li>
+          </ul>
         </div>
       </section>
 
@@ -669,15 +793,15 @@
         <div class="footer-top">
           <div class="footer-brand">
             <a class="footer-wordmark" href="#top">
-              <span class="fw-serif">PORTFOLIO</span>
-              <span class="fw-script">Presentation</span>
+              <span class="fw-serif">DOLI</span>
+              <span class="fw-script">Portfolio</span>
             </a>
             <p class="footer-tagline">
-              Crafting human-centered digital experiences with strategy, empathy, and timeless visual clarity.
+              Aspiring Data Analyst · B.Tech in Computer Science Engineering (Data Science) at ABES Institute of Technology, 3rd Year.
             </p>
             <span class="footer-availability">
               <i aria-hidden="true"></i>
-              Available for freelance projects
+              Open to internships &amp; opportunities
             </span>
           </div>
 
@@ -686,47 +810,42 @@
             <ul>
               <li><a href="#top">Home</a></li>
               <li><a href="#about">About</a></li>
-              <li><a href="#services-heading">Services</a></li>
-              <li><a href="#case-studies">Case Studies</a></li>
-              <li><a href="#testimonials">Testimonials</a></li>
+              <li><a href="#skills">Skills</a></li>
+              <li><a href="#internship">Internship</a></li>
+              <li><a href="#projects">Projects</a></li>
               <li><a href="#contact">Contact</a></li>
             </ul>
           </nav>
 
           <div class="footer-col">
-            <h3>Services</h3>
+            <h3>Focus Areas</h3>
             <ul>
-              <li><a href="#services-heading">UI/UX Design</a></li>
-              <li><a href="#services-heading">Web Design</a></li>
-              <li><a href="#services-heading">Branding</a></li>
-              <li><a href="#services-heading">Digital Design</a></li>
+              <li><a href="#skills">Python &amp; SQL</a></li>
+              <li><a href="#skills">Pandas &amp; NumPy</a></li>
+              <li><a href="#skills">Matplotlib</a></li>
+              <li><a href="#skills">Scikit-learn</a></li>
             </ul>
           </div>
 
           <div class="footer-col footer-connect">
-            <h3>Get in Touch</h3>
+            <h3>Connect</h3>
             <ul class="footer-contact-links">
-              <li><a href="mailto:hello@yourstudio.com">hello@yourstudio.com</a></li>
-              <li><span>Based Worldwide</span></li>
+              <li><a href="mailto:choudharydoli4@gmail.com">choudharydoli4@gmail.com</a></li>
+              <li><span>ABESIT · 3rd Year</span></li>
             </ul>
-            <div class="footer-socials" aria-label="Social media">
-              <a href="https://instagram.com" target="_blank" rel="noreferrer" aria-label="Instagram">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
-                  <rect x="3.5" y="3.5" width="17" height="17" rx="5" />
-                  <circle cx="12" cy="12" r="4" />
-                  <circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none" />
+            <div class="footer-socials" aria-label="Profiles">
+              <a href="mailto:choudharydoli4@gmail.com" aria-label="Email DOLI">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="5" width="18" height="14" rx="2.5" />
+                  <path d="m4 7 8 6 8-6" />
                 </svg>
               </a>
-              <a href="https://behance.net" target="_blank" rel="noreferrer" aria-label="Behance">
-                <span>Bē</span>
-              </a>
-              <a href="https://linkedin.com" target="_blank" rel="noreferrer" aria-label="LinkedIn">
+              <a href="https://www.linkedin.com/in/dolichoudhary12" target="_blank" rel="noreferrer" aria-label="LinkedIn">
                 <span>in</span>
               </a>
-              <a href="https://dribbble.com" target="_blank" rel="noreferrer" aria-label="Dribbble">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
-                  <circle cx="12" cy="12" r="8.5" />
-                  <path d="M5.5 8.5c4.5 1 8.5 3.8 11.5 10.5M4.2 14.5c4.2-1.8 9.2-2.2 15.8-.8M16.5 4.8c-1.8 4.2-5 7.2-10 9" />
+              <a href="https://github.com/Doli-527" target="_blank" rel="noreferrer" aria-label="GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 2.2A9.8 9.8 0 0 0 8.9 21.3c.5.1.7-.2.7-.5v-1.7c-2.7.6-3.3-1.2-3.3-1.2-.4-1.1-1.1-1.4-1.1-1.4-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.3 1.1 2.9.8.1-.6.3-1.1.6-1.3-2.2-.3-4.5-1.1-4.5-4.9 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.6 0 0 .8-.3 2.7 1a9.4 9.4 0 0 1 4.9 0c1.9-1.3 2.7-1 2.7-1 .5 1.3.2 2.3.1 2.6.6.7 1 1.6 1 2.7 0 3.8-2.3 4.6-4.5 4.9.4.3.7.9.7 1.9v2.8c0 .3.2.6.7.5A9.8 9.8 0 0 0 12 2.2Z" />
                 </svg>
               </a>
             </div>
@@ -734,8 +853,8 @@
         </div>
 
         <div class="footer-bottom">
-          <p class="footer-copy">© <span id="year">2026</span> Your Studio. All rights reserved.</p>
-          <p class="footer-note">Designed with warmth, intention &amp; smooth scroll motion</p>
+          <p class="footer-copy">© <span id="year">2026</span> DOLI. All rights reserved.</p>
+          <p class="footer-note">Built with clarity, data curiosity &amp; smooth scroll motion</p>
           <a class="back-to-top" href="#top" aria-label="Back to top">
             <span>Back to top</span>
             <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -746,42 +865,47 @@
       </footer>
     </main>
 
-    <!-- Case Study Preview Modal (native top-layer dialog with light-dismiss) -->
+    <!-- Project Details Modal (native top-layer dialog with light-dismiss) -->
     <dialog
-      id="case-dialog"
+      id="project-dialog"
       class="case-dialog"
       closedby="any"
-      aria-labelledby="case-dialog-title"
+      aria-labelledby="project-dialog-title"
     >
       <div class="case-dialog-inner">
         <div class="case-dialog-top">
-          <span class="eyebrow-pill" id="case-dialog-cat">Case Study</span>
-          <button class="dialog-close" type="button" id="case-dialog-close" aria-label="Close case study details">
+          <span class="eyebrow-pill" id="project-dialog-cat">Project</span>
+          <button class="dialog-close" type="button" id="project-dialog-close" aria-label="Close project details">
             ×
           </button>
         </div>
 
-        <h2 class="serif-heading" id="case-dialog-title">Project Title</h2>
-        <p class="dialog-summary" id="case-dialog-summary"></p>
-
-        <dl class="dialog-meta">
-          <div>
-            <dt>Role</dt>
-            <dd id="case-dialog-role"></dd>
-          </div>
-          <div>
-            <dt>Timeline</dt>
-            <dd id="case-dialog-timeline"></dd>
-          </div>
-          <div>
-            <dt>Outcome</dt>
-            <dd id="case-dialog-outcome"></dd>
-          </div>
-        </dl>
+        <h2 class="serif-heading" id="project-dialog-title">Project Title</h2>
+        <p class="dialog-subtitle" id="project-dialog-subtitle"></p>
+        <p class="dialog-summary" id="project-dialog-summary"></p>
 
         <div class="dialog-deliverables">
-          <h3>Key Deliverables</h3>
-          <ul id="case-dialog-deliverables"></ul>
+          <h3 id="project-dialog-list-heading">Highlights</h3>
+          <ul id="project-dialog-highlights"></ul>
+        </div>
+
+        <div class="dialog-tech-wrap">
+          <h3>Technologies</h3>
+          <ul class="tech-tags" id="project-dialog-tech"></ul>
+        </div>
+
+        <div class="dialog-actions">
+          <a
+            class="btn-coral"
+            id="project-dialog-repo"
+            href="https://github.com/Doli-527"
+            target="_blank"
+            rel="noreferrer"
+            hidden
+          >
+            <span>View on GitHub</span>
+            <span aria-hidden="true">↗</span>
+          </a>
         </div>
       </div>
     </dialog>
